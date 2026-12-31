@@ -16,3 +16,8 @@ DOMAIN-SUFFIX,guzzoni.apple.com
 DOMAIN-SUFFIX,cp4.cloudflare.com
 DOMAIN-SUFFIX,gspe1-ssl.ls.apple.com
 DOMAIN-SUFFIX,apps.mzstatic.com
+
+# steam
+- DOMAIN,steamcdn-a.akamaihd.net,🎯 全球直连
+- DOMAIN-SUFFIX,cm.steampowered.com,🎯 全球直连
+- DOMAIN-SUFFIX,steamserver.net,🎯 全球直连
