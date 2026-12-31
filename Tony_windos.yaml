@@ -64,6 +64,7 @@ proxy-providers:
       url: http://www.gstatic.com/generate_204
 
 rule-providers:
+  SteamDirect: {type: http, behavior: classical, format: text, interval: 86400, path: ./steam_direct.list, url: "https://raw.githubusercontent.com/ktmmox/openclash/refs/heads/main/steam_direct.list"}
   # 局域网   
   Lan: {type: http, behavior: classical, format: text, interval: 86400, url: 'https://github.com/Repcz/Tool/raw/X/Stash/Rules/Lan.list'}
   #广告拦截
@@ -103,7 +104,7 @@ rule-providers:
   Direct: {type: http, behavior: classical, format: text, interval: 86400, url: 'https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Clash/Direct/Direct.list'}
   # 国外网站
   Out: {type: http, behavior: classical, format: text, interval: 86400, url: 'https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Clash/Proxy/Proxy.list'}
-  Myrule: {type: http, behavior: classical, format: text, interval: 86400, url: 'https://raw.githubusercontent.com/Kokakoo/openclash/refs/heads/main/my_rule.list'}
+  Myrule: {type: http, behavior: classical, format: text, interval: 86400, url: 'https://raw.githubusercontent.com/ktmmox/openclash/refs/heads/main/my_rule.list'}
 
 proxies:
 # ================= 自建节点 =================
@@ -174,6 +175,7 @@ proxy-groups:
 
 
 rules:
+  - RULE-SET,SteamDirect,🎯 全球直连
   - RULE-SET,OpenAI,🤖 AI
   - RULE-SET,Claude,🤖 AI
   - RULE-SET,Github,🐸 三毛机场
